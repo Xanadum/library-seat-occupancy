@@ -1,0 +1,16 @@
+Video Input
+    │
+YOLO Person Detection (Ultralytics)
+    │  person-only boxes
+    ▼
+Seat ROI Hit Test
+(bottom-center + IoU)
+    │
+Temporal Debounce
+(rolling majority vote)
+    │
+Seat State
+(occupied / free)
+    │
+Seat Grid Visualization
+(red/green)

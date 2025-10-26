@@ -1,0 +1,41 @@
+# 📚 Library Seat Occupancy Monitoring System
+*HackOH/IO Honda Challenge – Real-time People Counting & Seat Availability*
+
+<div align="center">
+  <img src="docs/demo.gif" width="70%">
+  <p><strong>Real-time seat occupancy detection from a single overhead camera</strong></p>
+</div>
+
+---
+
+## 🧠 Motivation
+Students waste time searching for available seats in libraries and study spaces.  
+This system detects if a seat is **occupied or free** using overhead cameras, providing users with **real-time seat availability**.
+
+✅ No special hardware  
+✅ No QR code  
+✅ No check-in / check-out  
+✅ Just smart computer vision with YOLO
+
+---
+
+## 🚀 Features
+
+| Feature | Description |
+|--------|-------------|
+| 🎯 YOLO Person Detection | Robust real-time detection of people in each seat region |
+| 🪑 Seat ROI Mapping | Pre-defined polygons for each chair location |
+| 🧩 Spatial + Temporal Fusion | Debouncing ensures stable results without flicker |
+| 🔄 Frame-based Export | Annotated frames + abstract grid maps |
+| 📊 Time-series Output | Occupancy log CSV for analytics and dashboards |
+| 🏢 Indoor Friendly | Designed for fixed library surveillance cameras |
+
+---
+
+## 🧩 System Pipeline
+
+<img src="docs/pipeline.png" width="80%">
+
+---
+
+## 📂 Repository Structure

@@ -1,0 +1,18 @@
+# Method Overview
+
+## Problem
+Students waste time searching for available seats in libraries.
+This causes friction and unnecessary walking.
+
+## Solution
+YOLO-based occupancy detection using only overhead persons
++ seat ROIs + temporal smoothing.
+
+## Technical Notes
+- Person detection: YOLO11x, classes=[0]
+- ROI hit test: bottom-center point OR IoU > threshold
+- Debounce: rolling window majority vote (K=7)
+
+## Deployment
+- Fixed overhead camera
+- Privacy preserved (no identity)
